@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+matplotlib>=3.7
+seaborn>=0.13
+datasets>=2.19
+python-dotenv>=1.0
+tqdm>=4.66
+# Stage 1 (IMDb Top 1000) scoring uses a local Ollama model.
+# Stage 2 (MovieSum) orchestrates Claude subagents via Claude Code.
